@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>INK · Purchase Orders</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css?v=6" />
+</head>
+<body>
+  <div class="confetti" id="confetti" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">PO</span>
+      <div>
+        <h1>INK</h1>
+        <p class="eyebrow">purchase orders</p>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab is-on" data-view="shop" type="button">Catalog</button>
+      <button class="tab" data-view="archive" type="button">Orders</button>
+    </nav>
+    <div class="stats" id="stats">
+      <span class="pill">Loading…</span>
+    </div>
+  </header>
+
+  <main>
+    <section id="shop-view" class="view is-on">
+      <div class="page-head">
+        <div>
+          <h2>Build the drop.</h2>
+          <p class="lede">Dark desk. Fast cart. One tap and the PO is real.</p>
+        </div>
+      </div>
+
+      <div class="layout">
+        <div class="shelf" id="shelf"></div>
+
+        <aside class="clipboard" id="clipboard">
+          <div class="cart-head">
+            <h3>Cart</h3>
+            <p class="muted" id="cart-count">0 items</p>
+          </div>
+          <ul class="cart" id="cart"></ul>
+          <div class="cart-foot">
+            <div>
+              <p class="muted">Total</p>
+              <p class="total" id="cart-total">Rs. 0.00</p>
+            </div>
+            <button class="stamp-btn" id="checkout" type="button">Lock it in</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="archive-view" class="view">
+      <div class="page-head">
+        <div>
+          <h2>The archive</h2>
+          <p class="lede">Every order you locked in, ready to reopen or export.</p>
+        </div>
+      </div>
+      <div class="archive" id="archive"></div>
+    </section>
+  </main>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-card">
+      <p class="rubber">Saved</p>
+      <h3 id="modal-title">Order created</h3>
+      <p id="modal-copy"></p>
+      <div class="modal-actions">
+        <a class="stamp-btn" id="modal-pdf" href="#">Download PDF</a>
+        <button class="ghost" id="modal-close" type="button">Keep going</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/app.js?v=6"></script>
+</body>
+</html>

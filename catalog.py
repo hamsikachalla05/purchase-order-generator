@@ -1,0 +1,60 @@
+PRODUCTS = [
+    {
+        "name": "Pen",
+        "price": 10,
+        "emoji": "🖊️",
+        "tag": "writing",
+        "blurb": "Everyday ballpoint for notes and sign-offs.",
+        "tint": "#2EE6A6",
+    },
+    {
+        "name": "Notebook",
+        "price": 40,
+        "emoji": "📓",
+        "tag": "paper",
+        "blurb": "Ruled notebook for meetings and lists.",
+        "tint": "#5B8CFF",
+    },
+    {
+        "name": "Pencil",
+        "price": 5,
+        "emoji": "✏️",
+        "tag": "draft",
+        "blurb": "HB pencil for sketches and corrections.",
+        "tint": "#FFB020",
+    },
+    {
+        "name": "Marker",
+        "price": 25,
+        "emoji": "🖍️",
+        "tag": "highlight",
+        "blurb": "Bold marker for labels and callouts.",
+        "tint": "#FF5C7A",
+    },
+    {
+        "name": "A4 Sheets Pack",
+        "price": 200,
+        "emoji": "📄",
+        "tag": "print",
+        "blurb": "A4 printer paper for everyday office use.",
+        "tint": "#8B93A7",
+    },
+    {
+        "name": "File Folder",
+        "price": 30,
+        "emoji": "📁",
+        "tag": "storage",
+        "blurb": "Folder for keeping documents together.",
+        "tint": "#C084FC",
+    },
+    {
+        "name": "Stapler",
+        "price": 70,
+        "emoji": "📎",
+        "tag": "desk",
+        "blurb": "Desktop stapler for multi-page packs.",
+        "tint": "#3DDC97",
+    },
+]
+
+PRODUCT_MAP = {item["name"]: item for item in PRODUCTS}

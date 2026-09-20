@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+Order_*.pdf
+.DS_Store
